@@ -19,12 +19,12 @@
                     <nav>
                          <ul class="flex">
                               <li><a href="index.html">Home</a></li>
-                              <li><a href="">About</a></li>
+                              <li><a href="about.html">About</a></li>
                               <li><a href="">Portfolio</a></li>
                               <li><a href="">Expertise</a></li>
                               <li><a href="">Clients</a></li>
                               <li><a href="">Services</a></li>
-                              <li><a href="">Contact Us</a></li>
+                              <li><a href="contact.html">Contact Us</a></li>
                          </ul>
                     </nav>
                </header>
@@ -355,23 +355,6 @@
           </div>
      </footer>
 <script src="js/jquery.min.js"></script>
-<script>"use strict";
-$(function(){
-     $(".menu").click(function(){
-          $("nav").slideToggle();
-          $(this).toggleClass("active");
-     });
-
-     $(".works a.vert").click(function(e){
-          e.preventDefault();
-          $(".works a.vert").removeClass("active");
-          $(this).addClass("active");
-          $('.works .collapse').fadeOut(0);
-          $(this).next().fadeIn();
-
-     })
-
-});
-</script>
+<script src="js/common.js"></script>
 </body>
 </html>
